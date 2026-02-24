@@ -1,0 +1,50 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===== Jupyter Notebook =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===== Environment =====
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# ===== Dataset (large files — do not track) =====
+flower_data/
+data/
+*.tar.gz
+*.zip
+
+# ===== Model Weights =====
+*.pth
+*.pt
+*.h5
+best_model.pth
+flower-classifier-final.pth
+
+# ===== Generated Outputs =====
+training_curves.png
+confusion_matrix.png
+confused_pairs.png
+per_class_accuracy.png
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Misc =====
+*.log
+*.tmp
